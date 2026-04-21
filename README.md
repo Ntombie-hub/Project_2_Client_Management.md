@@ -1,2 +1,18 @@
-# Project_2_Client_Management.md
-Strategic approach to client retention and account growth through relationship management, proactive communication, and consistent follow-up.
+# Client Relationship & Account Growth
+
+## Overview
+This project focuses on how I manage and grow client relationships over time.
+
+---
+
+## Approach
+- Consistent communication and follow-ups  
+- Identifying upsell and repeat business opportunities  
+- Building trust through reliable delivery  
+
+---
+
+## Results
+- Increased client retention  
+- Repeat business from existing clients  
+- Strong long-term partnerships  
